@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+  <title id="title">Técnico en poste trabajando cables</title>
+  <desc id="desc">Ilustración de un técnico en poste con una escalera y cables de red.</desc>
+  <rect width="320" height="320" rx="32" fill="#fff7f1" />
+  <path d="M170 280v-208c0-12-10-22-22-22s-22 10-22 22v208" stroke="#92400e" stroke-width="16" stroke-linecap="round" />
+  <path d="M170 80h60" stroke="#f97316" stroke-width="12" stroke-linecap="round" />
+  <path d="M170 112h80" stroke="#0f172a" stroke-width="10" stroke-linecap="round" />
+  <path d="M170 144h84" stroke="#38bdf8" stroke-width="10" stroke-linecap="round" />
+  <path d="M170 176h72" stroke="#f97316" stroke-width="10" stroke-linecap="round" />
+  <path d="M170 208h88" stroke="#0f172a" stroke-width="10" stroke-linecap="round" />
+  <path d="M142 122l30-24 8 28-28 9-10-13z" fill="#0f172a" opacity="0.1" />
+  <path d="M148 106c-8 0-14 6-14 14s6 14 14 14c7 0 14-6 14-14s-7-14-14-14z" fill="#0f172a" />
+  <path d="M152 120l20 4c4 1 6 5 5 9l-8 28c-1 4-5 6-9 5l-20-4c-4-1-6-5-5-9l8-28c1-4 5-6 9-5z" fill="#f97316" />
+  <path d="M142 160c0 6 4 10 10 10h20c6 0 10-4 10-10v-28h-40v28z" fill="#fff3e0" />
+  <path d="M170 204l-10 44-16 24h52l-14-24-12-44z" fill="#0f172a" />
+  <path d="M136 228h48" stroke="#f97316" stroke-width="10" stroke-linecap="round" />
+  <path d="M124 84l-37-14" stroke="#0f172a" stroke-width="10" stroke-linecap="round" />
+  <path d="M122 76l-22-10" stroke="#0f172a" stroke-width="10" stroke-linecap="round" />
+</svg>

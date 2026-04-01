@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+  <title id="title">Ilustración de seguridad</title>
+  <desc id="desc">Escudo y candado para representar seguridad electrónica y protección.</desc>
+  <defs>
+    <linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#f97316" />
+    </linearGradient>
+    <linearGradient id="grad4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e2e8f0" />
+      <stop offset="100%" stop-color="#cbd5e1" />
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" rx="48" fill="#ffffff" stroke="#e2e8f0" stroke-width="6" />
+  <path d="M160 42c-54 0-98 44-98 98 0 40 24 78 62 94v46c0 5.5 4.5 10 10 10h52c5.5 0 10-4.5 10-10v-46c38-16 62-54 62-94 0-54-44-98-98-98z" fill="url(#grad3)" opacity="0.95" />
+  <path d="M160 66c-24 0-44 20-44 44 0 10 3.7 20 10 28v22h68v-22c6.3-8 10-18 10-28 0-24-20-44-44-44z" fill="url(#grad4)" />
+  <rect x="138" y="146" width="44" height="42" rx="8" fill="#0f172a" />
+  <circle cx="160" cy="168" r="6" fill="#f8fafc" />
+  <path d="M148 170h24v4h-24z" fill="#cbd5e1" />
+</svg>

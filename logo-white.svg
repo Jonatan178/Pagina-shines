@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" role="img" aria-labelledby="title desc">
+  <title id="title">Logo ALBKAR Blanco</title>
+  <desc id="desc">Logo en blanco para la cabecera</desc>
+  <g transform="translate(5 5)">
+    <path d="M34 38a14 14 0 1 1-28 0 14 14 0 0 1 28 0z" fill="#ffffff" opacity="0.98" />
+    <path d="M15 14 27 34H3Z" fill="#ffffff" />
+    <text x="44" y="22" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="800" fill="#ffffff">ALBKAR</text>
+    <text x="44" y="43" font-family="Inter, Arial, sans-serif" font-size="10" fill="#f8fafc">Construcciones y Servicios</text>
+  </g>
+</svg>

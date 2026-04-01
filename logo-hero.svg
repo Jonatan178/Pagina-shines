@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 80" role="img" aria-labelledby="title desc">
+  <title id="title">Logo ALBKAR</title>
+  <desc id="desc">Logo ALBKAR con triángulo naranja y texto en color oscuro</desc>
+  <defs>
+    <linearGradient id="triangleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+  </defs>
+  <g transform="translate(10 10)">
+    <path d="M30 40a14 14 0 1 1-28 0 14 14 0 0 1 28 0z" fill="#0f172a" opacity="0.08" />
+    <path d="M15 14 27 34H3Z" fill="url(#triangleGrad)" />
+    <text x="44" y="28" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="800" fill="#0f172a">ALBKAR</text>
+    <text x="44" y="52" font-family="Inter, Arial, sans-serif" font-size="12" fill="#475569" letter-spacing="0.12em">CONSTRUCCIONES Y SERVICIOS</text>
+  </g>
+</svg>
